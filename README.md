@@ -32,4 +32,4 @@ Enabled faster, data-driven HR decisions through interactive reporting.
 
 **Project Type**: HR Analytics | Business Intelligence | Data Visualization
 **Tool**: Microsoft Power BI
-**Screenshot** : 
+**Screenshot** : https://github.com/tatheramyata7399-ops/MLT-dashboard/blob/main/MLT.png
